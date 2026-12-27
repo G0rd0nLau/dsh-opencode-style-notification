@@ -1,4 +1,4 @@
-# dsh-notification-sound
+# dsh-opencode-style-notification
 
 [English](README.md) | 中文
 
