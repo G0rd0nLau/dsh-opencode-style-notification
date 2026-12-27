@@ -66,7 +66,7 @@
 
 ## 安装
 
-需要 DeepSeek Harness ≥ 0.3.0-rc.4（网页界面）。
+需要 DeepSeek Harness 网页界面。兼容 DSH 0.3.x（≥ 0.3.0-rc.4）与 0.4.x（已在 0.4.0-rc.1 上测试）。
 
 ```sh
 dsh plugin --profile <name> add dsh-notification-sound                  # 从 npm 安装

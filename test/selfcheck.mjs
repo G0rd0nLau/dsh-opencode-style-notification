@@ -11,6 +11,8 @@ const ok = (cond, label) => { console.log((cond ? 'OK  ' : 'FAIL') + ' ' + label
 const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'))
 ok(pkg.name === 'dsh-notification-sound', 'package name')
 ok(typeof pkg.engines?.dsh === 'string' && pkg.engines.dsh.length > 0, 'engines.dsh declared')
+ok(/\^0\.4\.0-rc\.1\b/.test(pkg.engines.dsh), 'engines.dsh accepts DSH 0.4.0-rc.1')
+ok(/\^0\.3\.0-rc\.4\b/.test(pkg.engines.dsh), 'engines.dsh keeps DSH 0.3.x support')
 ok(pkg.dsh?.bundle?.patch === './cordis.patch.yml' && fs.existsSync(path.join(ROOT, 'cordis.patch.yml')), 'bundle patch present')
 ok(pkg.dsh?.client?.platform === 'web', 'client platform declared')
 for (const key of ['.', './client', './locale/*.json', './icon']) {

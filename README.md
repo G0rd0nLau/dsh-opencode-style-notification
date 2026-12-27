@@ -66,7 +66,7 @@ The **Restore defaults** button at the top of the settings page puts every event
 
 ## Install
 
-Requires DeepSeek Harness ≥ 0.3.0-rc.4 with the Web GUI.
+Requires the DeepSeek Harness Web GUI. Compatible with DSH 0.3.x (≥ 0.3.0-rc.4) and 0.4.x (tested on 0.4.0-rc.1).
 
 ```sh
 dsh plugin --profile <name> add dsh-notification-sound          # from npm

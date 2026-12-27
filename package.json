@@ -1,6 +1,6 @@
 {
     "name": "dsh-notification-sound",
-    "version": "0.4.1",
+    "version": "0.4.2",
     "description": "Notification sounds for DeepSeek Harness: answer complete, permission request, question, error, subagent, and UI click. Ships an original deep-sea themed sound pack and OpenCode's clip library, with switchable Default and Opencode presets, restore-defaults and custom sound import in Settings.",
     "keywords": [
         "dsh",
@@ -38,7 +38,7 @@
         "LICENSE"
     ],
     "engines": {
-        "dsh": "^0.3.0-rc.4"
+        "dsh": "^0.3.0-rc.4 || ^0.4.0-rc.1"
     },
     "repository": {
         "type": "git",
